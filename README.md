@@ -8,3 +8,4 @@
 
 ## References
 GeneNMF repository: [GeneNMF on GitHub](https://github.com/carmonalab/GeneNMF)
+Paper: Andreatta, M., Yerly, L., Garnica, J. et al. **Mapping the transcriptional programs of invasion in human basal cell carcinoma.** *Communications Medicine* (2026). https://doi.org/10.1038/s43856-026-02049-9
